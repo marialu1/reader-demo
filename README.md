@@ -45,9 +45,13 @@ read(page):
 ## Structure
 ```text
 reader-demo/
-├── index.html     the demo: one file, no network requests
+├── index.html            the demo: one file, no network requests
+├── tests/reader.test.js  13 browser checks (Playwright)
 └── docs/preview.png
 ```
+
+## Tests
+`npm install && npm test` runs 13 checks in a real browser: the right fields are read, a page from another site gives nothing, two different cases are never mixed silently, New client and the idle timer clear the data, the diagnostics hold no customer values, and the page makes no network request.
 
 ## Limits
 It is a prototype. The items below are **not done yet** in any real code:
@@ -56,4 +60,10 @@ It is a prototype. The items below are **not done yet** in any real code:
 - Removing the test hook from release builds.
 - Reading fewer fields.
 
-The demo has no automated tests.
+
+
+## Part of a set
+Three small tools built around the same idea, answers people can trust, with the source shown: [Apolo](https://github.com/marialu1/apolo) (decision guide), [Promo Checker](https://github.com/marialu1/promo-checker-demo) and [Reader](https://github.com/marialu1/reader-demo) (read-only side panel). More at [dominatedbycline.github.io](https://dominatedbycline.github.io) · [LinkedIn](https://www.linkedin.com/in/marialuismartins).
+
+## License
+MIT, see [LICENSE](LICENSE).

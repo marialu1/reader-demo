@@ -1,0 +1,6 @@
+{
+  "name": "reader-demo",
+  "private": true,
+  "scripts": { "test": "node tests/reader.test.js" },
+  "devDependencies": { "playwright": "1.63.0" }
+}
